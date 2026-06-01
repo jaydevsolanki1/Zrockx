@@ -9,7 +9,11 @@ import { createContext, useContext, useEffect, useState } from "react";
 ====================================================== */
 
 /* ---------- CREATE CONTEXT ---------- */
-const ThemeContext = createContext();
+// const ThemeContext = createContext();
+const ThemeContext = createContext({
+  darkMode: false,
+  toggleTheme: () => {},
+});
 
 /* ======================================================
    THEME PROVIDER COMPONENT
@@ -59,6 +63,13 @@ export function ThemeProvider({ children }) {
    Used to easily access theme context anywhere in app
 ====================================================== */
 
+// export function useTheme() {
+//   return useContext(ThemeContext);
+// }
 export function useTheme() {
-  return useContext(ThemeContext);
+  const context = useContext(ThemeContext);
+
+  console.log("Theme Context:", context);
+
+  return context;
 }

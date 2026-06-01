@@ -44,3 +44,5 @@ body {
   overflow-x: hidden;
   font-family: sans-serif;
 }
+
+@custom-variant dark (&:where(.dark, .dark *));
