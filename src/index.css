@@ -1,0 +1,46 @@
+/* ======================================================
+   TAILWIND BASE STYLES
+   ------------------------------------------------------
+   This file configures:
+   - Tailwind CSS import
+   - Dark mode variant support
+   - Global layout reset
+   - Base typography + overflow handling
+====================================================== */
+
+/* ---------- IMPORT TAILWIND ---------- */
+@import "tailwindcss";
+
+/* ======================================================
+   DARK MODE VARIANT CONFIG
+   ------------------------------------------------------
+   Enables class-based dark mode:
+   - .dark class on <html> triggers dark styles
+====================================================== */
+/* @custom-variant dark (&:where(.dark, .dark *)); */
+
+/* ======================================================
+   GLOBAL LAYOUT RESET
+   ------------------------------------------------------
+   Ensures full-height application layout
+====================================================== */
+html,
+body,
+#root {
+  width: 100%;
+  min-height: 100%;
+}
+
+/* ======================================================
+   BASE BODY STYLING
+   ------------------------------------------------------
+   Controls:
+   - Default margin reset
+   - Prevent horizontal scroll
+   - Global font setup
+====================================================== */
+body {
+  margin: 0;
+  overflow-x: hidden;
+  font-family: sans-serif;
+}
